@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+    {% if page.status %}<span class="status status-{{ page.status | slugify }}">{{ page.status }}</span>{% endif %}
+  </p>
+  {{ content }}
+  <p class="post-back"><a href="{{ "/" | relative_url }}">← All entries</a></p>
+</article>

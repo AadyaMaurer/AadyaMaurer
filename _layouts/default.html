@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="{{ site.data.palette.light.bg }}" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="{{ site.data.palette.dark.bg }}" media="(prefers-color-scheme: dark)">
+  {% seo %}
+  <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ "/feed.xml" | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+      <nav class="site-nav">
+        <a href="{{ "/" | relative_url }}">Journal</a>
+        <a href="{{ "/about/" | relative_url }}">About</a>
+        <a href="{{ "/feed.xml" | relative_url }}">Feed</a>
+        <a href="https://github.com/{{ site.github_login }}">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>{{ site.title | escape }}</span>
+      <a href="https://github.com/{{ site.github_login }}">@{{ site.github_login }}</a>
+    </div>
+  </footer>
+</body>
+</html>

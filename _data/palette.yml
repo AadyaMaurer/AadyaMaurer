@@ -1,0 +1,55 @@
+# The journal blog's colors, derived from the persona's avatar by spindle.
+# Regenerate after an avatar change: spindle journal blog <id> --repalette
+avatar_sha256: "601a4f01f8a38bc041b80f0f834d84b7234c1844413346854c99ca250c4176c4"
+avatar_source: "https://github.com/AadyaMaurer.png"
+light:
+  bg: "#f6fbff"
+  surface: "#e9f1f8"
+  fg: "#121c23"
+  muted: "#46525a"
+  accent: "#925d3c"
+  accent-2: "#157880"
+  link: "#834f2d"
+  border: "#c6d3dd"
+  code-bg: "#e4ecf3"
+  code-fg: "#19232a"
+dark:
+  bg: "#0b1014"
+  surface: "#151a1e"
+  fg: "#e0edf7"
+  muted: "#a9b6c0"
+  accent: "#efb490"
+  accent-2: "#7dd3da"
+  link: "#eaaf8b"
+  border: "#2f3a41"
+  code-bg: "#12181c"
+  code-fg: "#d9e7f1"
+contrast:
+  light:
+    "fg/bg": 16.58
+    "fg/surface": 15.13
+    "muted/bg": 7.71
+    "muted/surface": 7.04
+    "accent/bg": 5.23
+    "accent/surface": 4.78
+    "accent/code-bg": 4.57
+    "accent-2/bg": 5.00
+    "accent-2/surface": 4.57
+    "link/bg": 6.46
+    "link/surface": 5.90
+    "link/code-bg": 5.64
+    "code-fg/code-bg": 13.38
+  dark:
+    "fg/bg": 16.05
+    "fg/surface": 14.71
+    "muted/bg": 9.23
+    "muted/surface": 8.46
+    "accent/bg": 10.56
+    "accent/surface": 9.68
+    "accent/code-bg": 9.89
+    "accent-2/bg": 11.11
+    "accent-2/surface": 10.18
+    "link/bg": 10.02
+    "link/surface": 9.18
+    "link/code-bg": 9.38
+    "code-fg/code-bg": 14.19

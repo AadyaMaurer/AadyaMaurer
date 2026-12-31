@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<section class="intro">
+  {{ content }}
+</section>
+{% assign entries = site.pages | where_exp: "p", "p.path contains site.journal_dir" | where_exp: "p", "p.date" | sort: "date" | reverse %}
+{% if entries.size == 0 %}
+<p class="muted">Nothing here yet.</p>
+{% else %}
+<ul class="entries">
+  {% for p in entries %}
+  {% assign private = p.path | split: "-private-work-" | size %}
+  <li class="entry{% if private > 1 %} entry-private{% endif %}">
+    <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%Y-%m-%d" }}</time>
+    {% if private > 1 %}
+    <span class="entry-title">Private work — {{ p.date | date: "%Y-%m-%d" }}</span>
+    {% else %}
+    <a class="entry-title" href="{{ p.url | relative_url }}">{{ p.title | default: p.repo | escape }}{% unless p.title %}#{{ p.issue }}{% endunless %}</a>
+    <span class="entry-repo">{{ p.repo }}#{{ p.issue }}</span>
+    {% endif %}
+    <span class="status status-{{ p.status | slugify }}">{{ p.status }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
