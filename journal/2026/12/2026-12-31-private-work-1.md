@@ -1,8 +1,8 @@
 ---
 date: 2026-12-31
-status: done
+status: in progress
 ---
 
 # Private work
 
-2026-12-31 · done
+2026-12-31 · in progress
